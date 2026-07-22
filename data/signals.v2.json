@@ -1,0 +1,668 @@
+{
+  "ts": 1784750080035,
+  "iso": "2026-07-22T19:54:40.035Z",
+  "version": 2,
+  "episodeNum": 1,
+  "equity": 99.64,
+  "walletBalance": 0.2,
+  "startingCapital": 100,
+  "goal": {
+    "target": 500,
+    "deadlineHours": 24,
+    "startEquity": 100,
+    "startedAt": 1784749441601
+  },
+  "totalPnl": -0.36,
+  "totalPnlPct": -0.36,
+  "progressPct": -0.09,
+  "goalGap": 400.36,
+  "realizedPnlEpisode": 0,
+  "peakEquity": 100,
+  "maxDrawdownPct": 0.006,
+  "riskState": "normal",
+  "regime": "broad_up",
+  "generation": 1,
+  "aggression": {
+    "kellyFraction": 0.45,
+    "leverageCap": 20,
+    "leverageCeiling": 40,
+    "unlockedLevel": 0
+  },
+  "lifetime": {
+    "episodes": 1,
+    "totalBlowups": 0,
+    "bestEpisodeReturnPct": 0,
+    "bestEquityEver": 100,
+    "careerStartedAt": 1784749441601
+  },
+  "fundingRate": 0.000016439733333333335,
+  "investedNotional": 561.26,
+  "grossLeverage": 5.633,
+  "positions": [
+    {
+      "symbol": "DOGE-USD",
+      "name": "Dogecoin",
+      "market": "crypto",
+      "side": "short",
+      "leverage": 12,
+      "notional": 244.8,
+      "margin": 20.4,
+      "entry": 0.07240752,
+      "mark": 0.07248517835522483,
+      "liqPrice": 0.07815184992,
+      "uPnl": -0.26,
+      "roiPct": -0.11,
+      "fundingAccrued": 0,
+      "setup_tag": "momentum",
+      "strategy_id": "tsmom",
+      "stopPct": 0.05,
+      "targetPct": 0.1,
+      "reason": "tsmom: 28d return -8.1% down"
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "market": "us",
+      "side": "long",
+      "leverage": 4,
+      "notional": 81.6,
+      "margin": 20.4,
+      "entry": 324.4671525,
+      "mark": 326.2808987312619,
+      "liqPrice": 282.286422675,
+      "uPnl": 0.46,
+      "roiPct": 0.56,
+      "fundingAccrued": 0,
+      "setup_tag": "momentum",
+      "strategy_id": "tsmom",
+      "stopPct": 0.05,
+      "targetPct": 0.1,
+      "reason": "tsmom: 28d return 11.6% up"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "us",
+      "side": "long",
+      "leverage": 4,
+      "notional": 63.89,
+      "margin": 15.97,
+      "entry": 212.82636,
+      "mark": 212.47901954671076,
+      "liqPrice": 185.1589332,
+      "uPnl": -0.1,
+      "roiPct": -0.16,
+      "fundingAccrued": 0,
+      "setup_tag": "breakout",
+      "strategy_id": "donchian",
+      "stopPct": 0.05,
+      "targetPct": 0.08,
+      "reason": "donchian: broke 20d high 212.50"
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "market": "us",
+      "side": "short",
+      "leverage": 4,
+      "notional": 81.6,
+      "margin": 20.4,
+      "entry": 388.555625,
+      "mark": 389.54493278416226,
+      "liqPrice": 439.06785625,
+      "uPnl": -0.21,
+      "roiPct": -0.25,
+      "fundingAccrued": 0,
+      "setup_tag": "momentum",
+      "strategy_id": "tsmom",
+      "stopPct": 0.05,
+      "targetPct": 0.1,
+      "reason": "tsmom: 28d return -3.6% down"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "us",
+      "side": "short",
+      "leverage": 4,
+      "notional": 44.91,
+      "margin": 11.23,
+      "entry": 374.31275,
+      "mark": 374.0328035800311,
+      "liqPrice": 422.97340749999995,
+      "uPnl": 0.03,
+      "roiPct": 0.07,
+      "fundingAccrued": 0,
+      "setup_tag": "momentum",
+      "strategy_id": "tsmom",
+      "stopPct": 0.05,
+      "targetPct": 0.1,
+      "reason": "tsmom: 28d return -5.6% down"
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "market": "us",
+      "side": "long",
+      "leverage": 4,
+      "notional": 44.46,
+      "margin": 11.11,
+      "entry": 244.8373575,
+      "mark": 244.86860210341413,
+      "liqPrice": 213.008501025,
+      "uPnl": 0.01,
+      "roiPct": 0.01,
+      "fundingAccrued": 0,
+      "setup_tag": "mean-reversion",
+      "strategy_id": "rsi2dip",
+      "stopPct": 0.05,
+      "targetPct": 0.06,
+      "reason": "rsi2dip: RSI2=0.0 oversold in uptrend"
+    }
+  ],
+  "watch": [
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin",
+      "market": "crypto",
+      "icon": "B",
+      "price": 65850.42,
+      "changePct": 1.626350765317933,
+      "trend": "up",
+      "rsi": 65.94735961793978,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "ETH-USD",
+      "name": "Ethereum",
+      "market": "crypto",
+      "icon": "E",
+      "price": 1924.21,
+      "changePct": 3.374780627896724,
+      "trend": "up",
+      "rsi": 71.53137391001178,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "SOL-USD",
+      "name": "Solana",
+      "market": "crypto",
+      "icon": "S",
+      "price": 77.54,
+      "changePct": 2.7551880834726323,
+      "trend": "up",
+      "rsi": 48.89108059878877,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "XRP-USD",
+      "name": "XRP",
+      "market": "crypto",
+      "icon": "X",
+      "price": 1.1368,
+      "changePct": 4.087599127231707,
+      "trend": "down",
+      "rsi": 62.88785444720187,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "DOGE-USD",
+      "name": "Dogecoin",
+      "market": "crypto",
+      "icon": "D",
+      "price": 0.07247,
+      "changePct": 0.0013799003711945797,
+      "trend": "down",
+      "rsi": 50.76065122985865,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple",
+      "market": "us",
+      "icon": "",
+      "price": 326.351,
+      "changePct": -0.3508396946564888,
+      "trend": "up",
+      "rsi": 74.24314960038615,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "market": "us",
+      "icon": "N",
+      "price": 212.345,
+      "changePct": -0.07294117647058877,
+      "trend": "down",
+      "rsi": 63.151490634376856,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft",
+      "market": "us",
+      "icon": "M",
+      "price": 389.6,
+      "changePct": -1.5241513535373892,
+      "trend": "down",
+      "rsi": 52.912811534394024,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "market": "us",
+      "icon": "T",
+      "price": 373.58,
+      "changePct": -5.293312376413324,
+      "trend": "down",
+      "rsi": 33.342079735540835,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "AMZN",
+      "name": "Amazon",
+      "market": "us",
+      "icon": "A",
+      "price": 244.89,
+      "changePct": -3.9496391590837865,
+      "trend": "down",
+      "rsi": 54.058415083860616,
+      "stale": false,
+      "inPosition": true
+    },
+    {
+      "symbol": "RELIANCE.NS",
+      "name": "Reliance",
+      "market": "india",
+      "icon": "R",
+      "price": 13.345761483092536,
+      "changePct": -0.6169983032546661,
+      "trend": "down",
+      "rsi": 48.75071284482538,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "TCS.NS",
+      "name": "TCS",
+      "market": "india",
+      "icon": "T",
+      "price": 22.87090259437626,
+      "changePct": 0.33166742389823634,
+      "trend": "down",
+      "rsi": 72.84045409856571,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "INFY.NS",
+      "name": "Infosys",
+      "market": "india",
+      "icon": "I",
+      "price": 10.89638030138263,
+      "changePct": -2.79933481152995,
+      "trend": "down",
+      "rsi": 68.46734962352689,
+      "stale": false,
+      "inPosition": false
+    },
+    {
+      "symbol": "HDFCBANK.NS",
+      "name": "HDFC Bank",
+      "market": "india",
+      "icon": "H",
+      "price": 7.800217492620785,
+      "changePct": -6.822961771619446,
+      "trend": "up",
+      "rsi": 39.58582532872357,
+      "stale": false,
+      "inPosition": false
+    }
+  ],
+  "episodes": [],
+  "brain": {
+    "generation": 1,
+    "episode": {
+      "num": 1,
+      "id": "ep_1784749441601_1"
+    },
+    "regime": "broad_up",
+    "aggression": {
+      "kellyFraction": 0.45,
+      "leverageCap": 20,
+      "leverageCeiling": 40,
+      "unlockedLevel": 0
+    },
+    "importance": {
+      "liquidation": 10,
+      "capital-floor": 10,
+      "stop-loss": 7,
+      "episode-end": 6,
+      "take-profit": 5,
+      "trailing-stop": 4,
+      "trend-flip": 3,
+      "rsi2-reverted": 3,
+      "manual-close": 3,
+      "strategy-exit": 3
+    },
+    "lifetime": {
+      "episodes": 1,
+      "totalBlowups": 0,
+      "bestEpisodeReturnPct": 0,
+      "bestEquityEver": 100,
+      "careerStartedAt": 1784749441601
+    },
+    "strategies": [
+      {
+        "id": "tsmom",
+        "name": "Time-series momentum",
+        "setup_tag": "momentum",
+        "markets": [
+          "crypto",
+          "us",
+          "india"
+        ],
+        "text": "Long when the 28-day trend is up (price > 200-SMA); short when down. Fast-resolving version for active trading.",
+        "status": "candidate",
+        "baseLev": 12,
+        "stopPct": 0.05,
+        "targetPct": 0.1,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      },
+      {
+        "id": "donchian",
+        "name": "Donchian breakout",
+        "setup_tag": "breakout",
+        "markets": [
+          "crypto",
+          "us",
+          "india"
+        ],
+        "text": "Long a 20-day high breakout above the 200-SMA; short the 20-day breakdown below it. Turtle-style trend following.",
+        "status": "candidate",
+        "baseLev": 12,
+        "stopPct": 0.05,
+        "targetPct": 0.08,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      },
+      {
+        "id": "rsi2dip",
+        "name": "RSI-2 dip (Connors)",
+        "setup_tag": "mean-reversion",
+        "markets": [
+          "crypto",
+          "us",
+          "india"
+        ],
+        "text": "Buy 2-day oversold ONLY in an uptrend (RSI2<10 & price>200-SMA); short overbought in a downtrend.",
+        "status": "candidate",
+        "baseLev": 10,
+        "stopPct": 0.05,
+        "targetPct": 0.06,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      },
+      {
+        "id": "mom_trend",
+        "name": "Momentum + trend",
+        "setup_tag": "trend",
+        "markets": [
+          "crypto",
+          "us",
+          "india"
+        ],
+        "text": "Long strong 28-day momentum above the 200-SMA; ride the trailing exit.",
+        "status": "candidate",
+        "baseLev": 10,
+        "stopPct": 0.05,
+        "targetPct": 0.08,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      },
+      {
+        "id": "orb",
+        "name": "Opening-range breakout",
+        "setup_tag": "orb",
+        "markets": [
+          "us"
+        ],
+        "text": "Trade the break of the first 30m session range at the US open (live-only).",
+        "status": "candidate",
+        "baseLev": 5,
+        "stopPct": 0.016,
+        "targetPct": 0.028,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      },
+      {
+        "id": "ibreakout",
+        "name": "Intraday breakout (discovered)",
+        "setup_tag": "breakout-15m",
+        "markets": [
+          "crypto"
+        ],
+        "text": "15-minute breakout of the prior ~12h range (48 bars). Tight 1.5% stop, 8% target. Forward-test only.",
+        "status": "candidate",
+        "baseLev": 15,
+        "stopPct": 0.015,
+        "targetPct": 0.08,
+        "intraday": true,
+        "n": 0,
+        "expectancy_R": 0,
+        "win_rate": 0,
+        "kelly": 0.12,
+        "confidence": 0.2
+      }
+    ],
+    "activeCount": 0,
+    "avoidList": [],
+    "lessons": [],
+    "recentGenerations": []
+  },
+  "world": {
+    "regime": "risk_off",
+    "risk_posture": "cautious",
+    "macro": {
+      "quotes": {
+        "TNX": {
+          "symbol": "^TNX",
+          "price": 4.657,
+          "prevClose": 4.569,
+          "changePct": 1.9260231998249087,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784746794000,
+          "ok": true
+        },
+        "VIX": {
+          "symbol": "^VIX",
+          "price": 17,
+          "prevClose": 16.73,
+          "changePct": 1.6138673042438707,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749171000,
+          "ok": true
+        },
+        "DXY": {
+          "symbol": "DX-Y.NYB",
+          "price": 101.125,
+          "prevClose": 100.75,
+          "changePct": 0.37220843672456577,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749478000,
+          "ok": true
+        },
+        "oil": {
+          "symbol": "CL=F",
+          "price": 86.7,
+          "prevClose": 82.49,
+          "changePct": 5.103648927142694,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749456000,
+          "ok": true
+        },
+        "gold": {
+          "symbol": "GC=F",
+          "price": 4139.8,
+          "prevClose": 4012.7,
+          "changePct": 3.167443367308804,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749474000,
+          "ok": true
+        }
+      },
+      "score": {
+        "label": "risk_off",
+        "score": -0.22983918307303836,
+        "posture": "cautious",
+        "drivers": {
+          "yields": {
+            "changePct": 1.9260231998249087,
+            "contribution": -0.6420077332749695
+          },
+          "dollar": {
+            "changePct": 0.37220843672456577,
+            "contribution": -0.18610421836228289
+          },
+          "vix": {
+            "price": 17,
+            "contribution": 0.2
+          },
+          "oil": {
+            "changePct": 5.103648927142694
+          },
+          "gold": {
+            "changePct": 3.167443367308804
+          }
+        }
+      }
+    },
+    "crypto": {
+      "fearGreed": {
+        "value": 33,
+        "classification": "Fear",
+        "asOf": "2026-07-22T00:00:00.000Z"
+      },
+      "funding": {
+        "avg8h": 0.000016439733333333335,
+        "crowd": "balanced",
+        "oiUsd": 4783464784.532438
+      },
+      "newsMood": {
+        "mean_s": -0.019791666666666666,
+        "mixed": false,
+        "volume": 7
+      }
+    },
+    "fearGreedCrypto": {
+      "value": 33,
+      "classification": "Fear",
+      "asOf": "2026-07-22T00:00:00.000Z"
+    },
+    "fearGreedStocks": {
+      "value": 43,
+      "classification": "fear",
+      "asOf": "2026-07-22T19:34:14+00:00"
+    },
+    "putCall": {
+      "ratio": 0.812,
+      "asOf": "2026-07-22T19:19:31.000Z",
+      "ageDays": 0,
+      "stale": false,
+      "rating": "extreme fear"
+    },
+    "fundingRate": 0.000016439733333333335,
+    "whaleCrowd": "balanced",
+    "oiUsd": 4783464784.532438,
+    "fed": {
+      "titles": [
+        "Agencies issue joint statement on handling of highly sensitive information during bank examinations",
+        "Federal Reserve Board issues enforcement action with former chief lending officer of Heritage State Bank",
+        "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+        "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+        "Federal Reserve Board issues enforcement action with TS Banking Group, Inc. and TS Contrarian Bancshares, Inc.",
+        "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+        "Federal Reserve Board requests comment on a proposal to amend its requirements for banks to maintain anti-money laundering programs",
+        "Federal Reserve Board issues enforcement action with Small Business Bank and announces termination enforcement actions with BNP Paribas S.A., BNP Paribas USA, Inc., BNP Paribas Securities Corp., and Community Bankshares, Inc.",
+        "Federal Reserve issues initial findings from its 2025 triennial payments study",
+        "Agencies release list of distressed or underserved nonmetropolitan middle-income geographies",
+        "Federal Reserve Board issues enforcement action with employee of Bank of Eufaula and S N B Bancshares, Inc.",
+        "Federal Reserve Board announces termination of enforcement action with Jiko Group, Inc.",
+        "Federal Reserve Board's annual bank stress test confirms that large banks are well positioned to weather a severe recession and able to continue to lend to households and businesses",
+        "Federal Reserve notes with deep sadness the passing of Alan Greenspan",
+        "Federal Reserve Board issues enforcement action with former employee of Bank of Eufaula and S N B Bancshares, Inc."
+      ]
+    },
+    "headlines": [
+      {
+        "title": "Movement Labs files for Chapter 11 bankruptcy after months of MOVE token turmoil",
+        "score": -0.7999999999999999
+      },
+      {
+        "title": "OpenAI says AI models escaped containment to hack Hugging Face",
+        "score": -0.6666666666666666
+      },
+      {
+        "title": "Hugging Face CEO Thanks Chinese AI for Saving the Day After OpenAI Hack",
+        "score": -0.6666666666666666
+      }
+    ],
+    "newsMood": {
+      "mean_s": -0.019791666666666666,
+      "dispersion": 0.18693845953768043,
+      "volume": 7,
+      "impact": -0.0021647135416666668,
+      "n": 64,
+      "top": [
+        {
+          "title": "Movement Labs files for Chapter 11 bankruptcy after months of MOVE token turmoil",
+          "score": -0.7999999999999999
+        },
+        {
+          "title": "OpenAI says AI models escaped containment to hack Hugging Face",
+          "score": -0.6666666666666666
+        },
+        {
+          "title": "Hugging Face CEO Thanks Chinese AI for Saving the Day After OpenAI Hack",
+          "score": -0.6666666666666666
+        }
+      ],
+      "mixed": false
+    },
+    "social": null,
+    "thesis": null,
+    "deep_due": false
+  }
+}

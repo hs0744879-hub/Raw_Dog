@@ -1,0 +1,395 @@
+{
+  "sources": {
+    "macro": {
+      "ok": true,
+      "data": {
+        "quotes": {
+          "TNX": {
+            "symbol": "^TNX",
+            "price": 4.657,
+            "prevClose": 4.569,
+            "changePct": 1.9260231998249087,
+            "marketState": "UNKNOWN",
+            "currency": "USD",
+            "sessionStart": 1784746794000,
+            "ok": true
+          },
+          "VIX": {
+            "symbol": "^VIX",
+            "price": 17,
+            "prevClose": 16.73,
+            "changePct": 1.6138673042438707,
+            "marketState": "UNKNOWN",
+            "currency": "USD",
+            "sessionStart": 1784749171000,
+            "ok": true
+          },
+          "DXY": {
+            "symbol": "DX-Y.NYB",
+            "price": 101.125,
+            "prevClose": 100.75,
+            "changePct": 0.37220843672456577,
+            "marketState": "UNKNOWN",
+            "currency": "USD",
+            "sessionStart": 1784749478000,
+            "ok": true
+          },
+          "oil": {
+            "symbol": "CL=F",
+            "price": 86.7,
+            "prevClose": 82.49,
+            "changePct": 5.103648927142694,
+            "marketState": "UNKNOWN",
+            "currency": "USD",
+            "sessionStart": 1784749456000,
+            "ok": true
+          },
+          "gold": {
+            "symbol": "GC=F",
+            "price": 4139.8,
+            "prevClose": 4012.7,
+            "changePct": 3.167443367308804,
+            "marketState": "UNKNOWN",
+            "currency": "USD",
+            "sessionStart": 1784749474000,
+            "ok": true
+          }
+        },
+        "score": {
+          "label": "risk_off",
+          "score": -0.22983918307303836,
+          "posture": "cautious",
+          "drivers": {
+            "yields": {
+              "changePct": 1.9260231998249087,
+              "contribution": -0.6420077332749695
+            },
+            "dollar": {
+              "changePct": 0.37220843672456577,
+              "contribution": -0.18610421836228289
+            },
+            "vix": {
+              "price": 17,
+              "contribution": 0.2
+            },
+            "oil": {
+              "changePct": 5.103648927142694
+            },
+            "gold": {
+              "changePct": 3.167443367308804
+            }
+          }
+        }
+      },
+      "ts": 1784750079178,
+      "error": null
+    },
+    "cryptoFng": {
+      "ok": true,
+      "data": {
+        "value": 33,
+        "classification": "Fear",
+        "asOf": "2026-07-22T00:00:00.000Z"
+      },
+      "ts": 1784749450451,
+      "error": null
+    },
+    "cnnFng": {
+      "ok": true,
+      "data": {
+        "value": 43,
+        "classification": "fear",
+        "asOf": "2026-07-22T19:34:14+00:00"
+      },
+      "ts": 1784749450452,
+      "error": null
+    },
+    "cboePutCall": {
+      "ok": true,
+      "data": {
+        "ratio": 0.812,
+        "asOf": "2026-07-22T19:19:31.000Z",
+        "ageDays": 0,
+        "stale": false,
+        "rating": "extreme fear"
+      },
+      "ts": 1784749450452,
+      "error": null
+    },
+    "hyperliquid": {
+      "ok": true,
+      "data": {
+        "rows": [
+          {
+            "symbol": "BTC",
+            "fundingHourly": 0.0000086586,
+            "funding8h": 0.0000692688,
+            "openInterest": 36724.1799600001,
+            "markPx": 65852
+          },
+          {
+            "symbol": "ETH",
+            "fundingHourly": 3.741e-7,
+            "funding8h": 0.0000029928,
+            "openInterest": 1041666.6367999996,
+            "markPx": 1924.09
+          },
+          {
+            "symbol": "SOL",
+            "fundingHourly": -0.0000028678,
+            "funding8h": -0.0000229424,
+            "openInterest": 4653046.119999995,
+            "markPx": 77.55
+          }
+        ],
+        "avgFunding8h": 0.000016439733333333335,
+        "oiUsd": 4783464784.532438,
+        "crowd": "balanced"
+      },
+      "ts": 1784750079178,
+      "error": null
+    },
+    "stocktwits": {
+      "ok": false,
+      "data": null,
+      "ts": 1784750079179,
+      "error": "stocktwits: all symbols failed (blocked or down)"
+    },
+    "fedHeadlines": {
+      "ok": true,
+      "data": {
+        "titles": [
+          "Agencies issue joint statement on handling of highly sensitive information during bank examinations",
+          "Federal Reserve Board issues enforcement action with former chief lending officer of Heritage State Bank",
+          "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+          "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+          "Federal Reserve Board issues enforcement action with TS Banking Group, Inc. and TS Contrarian Bancshares, Inc.",
+          "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+          "Federal Reserve Board requests comment on a proposal to amend its requirements for banks to maintain anti-money laundering programs",
+          "Federal Reserve Board issues enforcement action with Small Business Bank and announces termination enforcement actions with BNP Paribas S.A., BNP Paribas USA, Inc., BNP Paribas Securities Corp., and Community Bankshares, Inc.",
+          "Federal Reserve issues initial findings from its 2025 triennial payments study",
+          "Agencies release list of distressed or underserved nonmetropolitan middle-income geographies",
+          "Federal Reserve Board issues enforcement action with employee of Bank of Eufaula and S N B Bancshares, Inc.",
+          "Federal Reserve Board announces termination of enforcement action with Jiko Group, Inc.",
+          "Federal Reserve Board's annual bank stress test confirms that large banks are well positioned to weather a severe recession and able to continue to lend to households and businesses",
+          "Federal Reserve notes with deep sadness the passing of Alan Greenspan",
+          "Federal Reserve Board issues enforcement action with former employee of Bank of Eufaula and S N B Bancshares, Inc."
+        ]
+      },
+      "ts": 1784749450454,
+      "error": null
+    },
+    "cryptoNews": {
+      "ok": true,
+      "data": {
+        "mean_s": -0.019791666666666666,
+        "dispersion": 0.18693845953768043,
+        "volume": 7,
+        "impact": -0.0021647135416666668,
+        "n": 64,
+        "top": [
+          {
+            "title": "Movement Labs files for Chapter 11 bankruptcy after months of MOVE token turmoil",
+            "score": -0.7999999999999999
+          },
+          {
+            "title": "OpenAI says AI models escaped containment to hack Hugging Face",
+            "score": -0.6666666666666666
+          },
+          {
+            "title": "Hugging Face CEO Thanks Chinese AI for Saving the Day After OpenAI Hack",
+            "score": -0.6666666666666666
+          }
+        ],
+        "mixed": false
+      },
+      "ts": 1784749450455,
+      "error": null
+    },
+    "gdeltTone": {
+      "ok": false,
+      "data": null,
+      "ts": 1784749450455,
+      "error": "This operation was aborted"
+    }
+  },
+  "digest": {
+    "regime": "risk_off",
+    "risk_posture": "cautious",
+    "macro": {
+      "quotes": {
+        "TNX": {
+          "symbol": "^TNX",
+          "price": 4.657,
+          "prevClose": 4.569,
+          "changePct": 1.9260231998249087,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784746794000,
+          "ok": true
+        },
+        "VIX": {
+          "symbol": "^VIX",
+          "price": 17,
+          "prevClose": 16.73,
+          "changePct": 1.6138673042438707,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749171000,
+          "ok": true
+        },
+        "DXY": {
+          "symbol": "DX-Y.NYB",
+          "price": 101.125,
+          "prevClose": 100.75,
+          "changePct": 0.37220843672456577,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749478000,
+          "ok": true
+        },
+        "oil": {
+          "symbol": "CL=F",
+          "price": 86.7,
+          "prevClose": 82.49,
+          "changePct": 5.103648927142694,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749456000,
+          "ok": true
+        },
+        "gold": {
+          "symbol": "GC=F",
+          "price": 4139.8,
+          "prevClose": 4012.7,
+          "changePct": 3.167443367308804,
+          "marketState": "UNKNOWN",
+          "currency": "USD",
+          "sessionStart": 1784749474000,
+          "ok": true
+        }
+      },
+      "score": {
+        "label": "risk_off",
+        "score": -0.22983918307303836,
+        "posture": "cautious",
+        "drivers": {
+          "yields": {
+            "changePct": 1.9260231998249087,
+            "contribution": -0.6420077332749695
+          },
+          "dollar": {
+            "changePct": 0.37220843672456577,
+            "contribution": -0.18610421836228289
+          },
+          "vix": {
+            "price": 17,
+            "contribution": 0.2
+          },
+          "oil": {
+            "changePct": 5.103648927142694
+          },
+          "gold": {
+            "changePct": 3.167443367308804
+          }
+        }
+      }
+    },
+    "crypto": {
+      "fearGreed": {
+        "value": 33,
+        "classification": "Fear",
+        "asOf": "2026-07-22T00:00:00.000Z"
+      },
+      "funding": {
+        "avg8h": 0.000016439733333333335,
+        "crowd": "balanced",
+        "oiUsd": 4783464784.532438
+      },
+      "newsMood": {
+        "mean_s": -0.019791666666666666,
+        "mixed": false,
+        "volume": 7
+      }
+    },
+    "fearGreedCrypto": {
+      "value": 33,
+      "classification": "Fear",
+      "asOf": "2026-07-22T00:00:00.000Z"
+    },
+    "fearGreedStocks": {
+      "value": 43,
+      "classification": "fear",
+      "asOf": "2026-07-22T19:34:14+00:00"
+    },
+    "putCall": {
+      "ratio": 0.812,
+      "asOf": "2026-07-22T19:19:31.000Z",
+      "ageDays": 0,
+      "stale": false,
+      "rating": "extreme fear"
+    },
+    "fundingRate": 0.000016439733333333335,
+    "whaleCrowd": "balanced",
+    "oiUsd": 4783464784.532438,
+    "fed": {
+      "titles": [
+        "Agencies issue joint statement on handling of highly sensitive information during bank examinations",
+        "Federal Reserve Board issues enforcement action with former chief lending officer of Heritage State Bank",
+        "Minutes of the Board's discount rate meetings on June 8 and June 17, 2026",
+        "Federal Reserve announces the leadership and objectives of its task forces to advance the conduct of monetary policy",
+        "Federal Reserve Board issues enforcement action with TS Banking Group, Inc. and TS Contrarian Bancshares, Inc.",
+        "Minutes of the Federal Open Market Committee, June 16-17, 2026",
+        "Federal Reserve Board requests comment on a proposal to amend its requirements for banks to maintain anti-money laundering programs",
+        "Federal Reserve Board issues enforcement action with Small Business Bank and announces termination enforcement actions with BNP Paribas S.A., BNP Paribas USA, Inc., BNP Paribas Securities Corp., and Community Bankshares, Inc.",
+        "Federal Reserve issues initial findings from its 2025 triennial payments study",
+        "Agencies release list of distressed or underserved nonmetropolitan middle-income geographies",
+        "Federal Reserve Board issues enforcement action with employee of Bank of Eufaula and S N B Bancshares, Inc.",
+        "Federal Reserve Board announces termination of enforcement action with Jiko Group, Inc.",
+        "Federal Reserve Board's annual bank stress test confirms that large banks are well positioned to weather a severe recession and able to continue to lend to households and businesses",
+        "Federal Reserve notes with deep sadness the passing of Alan Greenspan",
+        "Federal Reserve Board issues enforcement action with former employee of Bank of Eufaula and S N B Bancshares, Inc."
+      ]
+    },
+    "headlines": [
+      {
+        "title": "Movement Labs files for Chapter 11 bankruptcy after months of MOVE token turmoil",
+        "score": -0.7999999999999999
+      },
+      {
+        "title": "OpenAI says AI models escaped containment to hack Hugging Face",
+        "score": -0.6666666666666666
+      },
+      {
+        "title": "Hugging Face CEO Thanks Chinese AI for Saving the Day After OpenAI Hack",
+        "score": -0.6666666666666666
+      }
+    ],
+    "newsMood": {
+      "mean_s": -0.019791666666666666,
+      "dispersion": 0.18693845953768043,
+      "volume": 7,
+      "impact": -0.0021647135416666668,
+      "n": 64,
+      "top": [
+        {
+          "title": "Movement Labs files for Chapter 11 bankruptcy after months of MOVE token turmoil",
+          "score": -0.7999999999999999
+        },
+        {
+          "title": "OpenAI says AI models escaped containment to hack Hugging Face",
+          "score": -0.6666666666666666
+        },
+        {
+          "title": "Hugging Face CEO Thanks Chinese AI for Saving the Day After OpenAI Hack",
+          "score": -0.6666666666666666
+        }
+      ],
+      "mixed": false
+    },
+    "social": null,
+    "thesis": null,
+    "deep_due": false
+  },
+  "updatedAt": 1784750080032
+}

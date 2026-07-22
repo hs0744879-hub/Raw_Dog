@@ -1,0 +1,6 @@
+{"trade_id":"DOGE-USD_tsmom_1784749450443_mz487o","symbol":"DOGE-USD","market":"crypto","side":"short","op":"open","qty":3380.8643080166257,"price":0.072408,"fee":0.1224,"leverage":12,"ts":1784749450444}
+{"trade_id":"AAPL_tsmom_1784749450443_z9bbt7","symbol":"AAPL","market":"us","side":"long","op":"open","qty":0.2514892474362254,"price":324.467153,"fee":0.0408,"leverage":4,"ts":1784749450445}
+{"trade_id":"NVDA_donchian_1784749450443_ugoy62","symbol":"NVDA","market":"us","side":"long","op":"open","qty":0.3002188300981132,"price":212.82636,"fee":0.0319,"leverage":4,"ts":1784749450448}
+{"trade_id":"MSFT_tsmom_1784749450443_9lbsus","symbol":"MSFT","market":"us","side":"short","op":"open","qty":0.210008541248116,"price":388.555625,"fee":0.0408,"leverage":4,"ts":1784749450449}
+{"trade_id":"TSLA_tsmom_1784749450443_p28h25","symbol":"TSLA","market":"us","side":"short","op":"open","qty":0.11996715342733706,"price":374.31275,"fee":0.0225,"leverage":4,"ts":1784749450449}
+{"trade_id":"AMZN_rsi2dip_1784749450443_luiurp","symbol":"AMZN","market":"us","side":"long","op":"open","qty":0.18158728474652786,"price":244.837358,"fee":0.0222,"leverage":4,"ts":1784749450450}
